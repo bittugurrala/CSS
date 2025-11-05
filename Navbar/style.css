@@ -1,0 +1,17 @@
+.navbar{
+    width: 900px;
+    height: 50px;
+    border: 2px solid green;
+    background-color: pink;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    padding-left: 20px;
+}
+.item{
+    margin-right: 20px
+}
+
+a{
+    font-size: 24px;
+}
